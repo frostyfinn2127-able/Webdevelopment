@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+form {
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  padding: 6px;
+  width: 250px;
+}
+
+input[type="submit"] {
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+article {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+article img {
+  display: block;
+  margin: 10px 0;
+}
